@@ -38,6 +38,7 @@
   <project name="CalyxOS/chromium-patches" />
   <project name="CalyxOS/ci-images-fdroid-repo" />
   <project name="CalyxOS/ci-templates" />
+  <project name="CalyxOS/ci-test" />
   <project name="CalyxOS/device-flasher" />
   <project name="CalyxOS/device_calyx_sepolicy" />
   <project name="CalyxOS/device_common" />
@@ -457,6 +458,7 @@
   <project name="CalyxOS/platform_packages_modules_CrashRecovery" />
   <project name="CalyxOS/platform_packages_modules_DeviceLock" />
   <project name="CalyxOS/platform_packages_modules_DnsResolver" />
+  <project name="CalyxOS/platform_packages_modules_ImsStack" />
   <project name="CalyxOS/platform_packages_modules_IntentResolver" />
   <project name="CalyxOS/platform_packages_modules_Media" />
   <project name="CalyxOS/platform_packages_modules_NeuralNetworks" />
